@@ -1,0 +1,190 @@
+{
+    "category":[
+        {
+            "icon":"fa-solid fa-gamepad",
+            "name": "Game"
+        },
+        {
+            "icon":"fa-solid fa-briefcase",
+            "name": "Business"
+        },
+        {
+            "icon":"fa-solid fa-graduation-cap",
+            "name": "Student"
+        },
+        {
+            "icon":"fa-solid fa-laptop",
+            "name": "Ultrabook"
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "title": "Dell Alienware 16 Aurora Gaming Laptop",
+            "specification": "16GB DDR5, 2x8GB, 5600MT/s, 1TB M.2 PCIe NVMe Solid State Drive",
+            "price": 250590.00,
+            "category": "Business",
+            "image": "https://dellstatic.luroconnect.com/media/catalog/product/cache/74ae05ef3745aec30d7f5a287debd7f5/a/l/alienware-ac16250-laptop-c-15000ff105-bl_2_1.png",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 4.4,
+                "count": 575
+            }
+        },
+        {
+            "id": 2,
+            "title": "HP 15, 13th Gen Intel Core i5-1334U Laptop",
+            "specification":"12GB DDR4,512GB SSD) Anti-Glare,Micro-Edge,15.6''/39.6cm, FHD, Win11,M365,Office24",
+            "price": 77380,
+            "category": "Business",
+            "image": "https://m.media-amazon.com/images/I/71bagLp2sXL._SX679_.jpg",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 3.9,
+                "count": 33
+            }
+        },
+        {
+            "id": 3,
+            "title": "Acer, Aspire 3, Intel Celeron N4500 processor, Windows 11 Home",
+            "specification":"8 GB RAM, 512 GB SSD, 11.6 (29.46 cm), Steel Gray, A311-45, 1 kg Thin and Light Laptop",
+            "price": 39999.00,
+            "category": "Student",
+            "image": "https://static-ecapac.acer.com/media/catalog/product/b/a/base_image_16_un.354si.00p.jpg",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 4.2,
+                "count": 276
+            }
+        },
+        {
+            "id": 4,
+            "title": "Acer, PREDATOR HELIOS NEO 16",
+            "specification":"8GB GDDR7 VRAM, 16GB RAM, 1TB SSD, 16.0 (40.64 cm) display",
+            "price": 279999.00,
+            "category": "Business",
+            "image": "https://static-ecapac.acer.com/media/catalog/product/f/r/frame-00_nh.u4qsi.004_1.jpg",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 2.8,
+                "count": 47
+            }
+        },
+        {
+            "id": 5,
+            "title": "Lenovo ThinkPad E14",
+            "specification":"Intel Core Ultra 7, 32GB RAM, 512 SSD, Win 11 Home",
+            "price": 164991,
+            "category": "Business",
+            "image": "https://p3-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-e-series/len101t0143/lenovo-thinkpad-e14-gen-7-14-intel-pdp-gallery-1.png",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 4.9,
+                "count": 632
+            }
+        },
+        {
+            "id": 6,
+            "title": "Lenovo ThinkPad T14",
+            "specification":"Intel Core Ultra 5, 16GB RAM, 512 SSD, Win 11 Pro",
+            "price": 187490,
+            "category": "Gaming",
+            "image": "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-t-series/len101t0127/thinkpad-t14-gen-6-14-gallery-2.png",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 4.5,
+                "count": 118
+            }
+        },
+        {
+            "id": 7,
+            "title": "HP 15-fa2197TX",
+            "specification":"Intel Core i5 13th Gen-13420H 15.6 Inches Gaming Laptop (16GB/512GB SSD/Windows 11/Blue/2.29 Kg)",
+            "price": 66990,
+            "category": "Student",
+            "image": "https://img4.gadgetsnow.com/gd/images/products/additional/large/G692549_View_1/computer-laptop/laptops/hp-15-fa2197tx-intel-core-i5-13th-gen-13420h-15-6-inches-gaming-laptop-16gb-512gb-ssd-windows-11-blue-2-29-kg-.jpg",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 4.4,
+                "count": 205
+            }
+        },
+        {
+            "id": 8,
+            "title": "HP OmniBook 5 Flip 14-fp0141TU D30Q8PA",
+            "specification":"Core 5-120U (10C), 16GB LPDDR5, 512GB SSD, Intel Graphics, Windows 11, MS Office 2024",
+            "price": 124999.00,
+            "category": "Ultrabook",
+            "image": "https://uniquec.com/wp-content/uploads/2026/01/HP-OmniBook-5-Flip-14-fp-Glacier-Silver.png",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 2.6,
+                "count": 39
+            }
+        },
+        {
+            "id": 9,
+            "title": "Asus Vivobook 16 X1607CA-MB349WS",
+            "specification":"Intel Core™ Ultra 5 225H (14C / 14T, up to 4.9GHz), 16 GB DDR5 RAM, 512 GB PCIe® 4.0 NVMe™ M.2 SSD",
+            "price": 92990.00,
+            "category": "",
+            "image": "https://yourshoppy.com/wp-content/uploads/2026/06/Asus-Vivobook-16-X1607CA-MB349WS-9.webp",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 4.1,
+                "count": 321
+            }
+        },
+        {
+            "id": 10,
+            "title": "Primebook 2 Max",
+            "specification":"8GB RAM, 128GB UFS Storage | 15.6-Inch Full HD IPS Display",
+            "price": 28990.00,
+            "category": "Student",
+            "image": "https://saumyasstores.com/cdn/shop/files/51JTBldTCXL._SL500.jpg",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 3.7,
+                "count": 142
+            }
+        },
+        {
+            "id": 11,
+            "title": "Galaxy Book6 Pro",
+            "specification":"Intel Core Ultra 7 Touchscreen Thin & Light Laptop",
+            "price": 282990.00,
+            "category": "Ultrabook",
+            "image": "https://images.samsung.com/is/image/samsung/assets/in/galaxy-book6-pro-pc-1600x864-03.jpg",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 4.9,
+                "count": 517
+            }
+        },
+        {
+            "id": 12,
+            "title": "Asus FX677VU-RL055WS",
+            "specification":"Intel Core 5 210H 16 Inches Gaming Laptop (16GB/512GB SSD/Windows 11/Mecha Gray/2.2 Kg)",
+            "price": 87990,
+            "category": "Gaming",
+            "image": "https://img3.gadgetsnow.com/gd/images/products/additional/large/G665864_View_1/computer-laptop/laptops/asus-fx677vu-rl055ws-intel-core-5-210h-16-inches-gaming-laptop-16gb-512gb-ssd-windows-11-mecha-gray-2-2-kg-.jpg",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 1.0,
+                "count": 10
+            }
+        }
+    ]
+}
